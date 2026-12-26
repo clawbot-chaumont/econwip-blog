@@ -238,13 +238,12 @@ There is a slight tilt towards caution in 2027, but no clear swing in mood over 
 
 ### The Fed and European central banks
 
-For this question we went beyond the AEA meeting and used every conference in econwip.eu. Among papers with at least one author at the Federal Reserve System or at a European central bank (the ECB and national central banks, including the Bank of England), 85 mention AI, machine learning or related methods. A paper with authors on both sides counts in both columns.
+For this question we went beyond the AEA meeting and used every conference in econwip.eu. Among papers with at least one author at the Federal Reserve System or at a European central bank (the ECB and national central banks, including the Bank of England), 82 study AI or use it, including machine learning and related methods. A paper with authors on both sides counts in both columns.
 
 | | Federal Reserve | European central banks |
 |---|---:|---:|
 | Papers that study AI | 13 | 11 |
 | Papers that use it as a tool | 28 | 32 |
-| Passing mention only | 3 | 0 |
 
 The first finding: **central banks use AI far more than they study it**, mostly for forecasting and for measuring things from text.
 
