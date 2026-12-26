@@ -1,0 +1,9 @@
+{"slug": {{ page.url | split: "/" | last | jsonify }},
+"title": {{ page.title | jsonify }},
+"date": "{{ page.date | date: '%Y-%m-%d' }}",
+"updated": {{ page.updated | jsonify }},
+"author": {{ page.author | jsonify }},
+"description": {{ page.description | jsonify }},
+"image": {{ page.image | jsonify }},
+"words": {{ content | strip_html | number_of_words }},
+"html": {{ content | jsonify }}}

@@ -1,0 +1,12 @@
+title: EconWIP blog
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+timezone: Europe/Paris
+# Each post is published as JSON; econwip.eu draws the page around it.
+permalink: /posts/:title/
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post, author: Antoine Baena }
+exclude: [README.md, Gemfile, Gemfile.lock, vendor, archive]
