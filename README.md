@@ -47,3 +47,5 @@ BLOG_SOURCE_URL=http://127.0.0.1:4000 npm run dev:vinext
 `archive/<post>/` keeps the Bluesky and LinkedIn drafts and their charts, for memory. Jekyll
 excludes it, so it is not served on the blog. It is still visible to anyone browsing this
 public repository.
+
+Coding agents: read [AGENTS.md](AGENTS.md) before drafting a post.

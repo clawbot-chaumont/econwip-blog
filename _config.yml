@@ -9,4 +9,4 @@ permalink: /posts/:title/
 defaults:
   - scope: { path: "", type: posts }
     values: { layout: post, author: Antoine Baena }
-exclude: [README.md, Gemfile, Gemfile.lock, vendor, archive]
+exclude: [README.md, AGENTS.md, Gemfile, Gemfile.lock, vendor, archive]
