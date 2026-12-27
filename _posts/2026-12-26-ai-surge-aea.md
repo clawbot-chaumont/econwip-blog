@@ -1,5 +1,5 @@
 ---
-title: "AI is surging at the economics' biggest conference"
+title: "AI is surging at the biggest economics conference"
 description: "Nine years of AEA/ASSA programmes, in five charts: how artificial intelligence moved to the centre of the agenda."
 image: charts/1_share.png
 ---
