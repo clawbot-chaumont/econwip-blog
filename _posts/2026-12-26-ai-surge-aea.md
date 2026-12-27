@@ -1,10 +1,12 @@
 ---
-title: "AI is surging at the economics profession's biggest meeting"
+title: "AI is surging at the economics' biggest conference"
 description: "Nine years of AEA/ASSA programmes, in five charts: how artificial intelligence moved to the centre of the agenda."
 image: charts/1_share.png
 ---
 
-At the [2027 AEA/ASSA Annual Meeting](https://econwip.eu/conferences/aea/2027/), which opens in Washington on 2 January, **147 of 2,263 papers** are about artificial intelligence. In 2023 there were 9. We read nine years of programmes, 20,741 papers, to see what happened. By way of comparison, [Phil Leslie](https://thejudgmentbottleneck.substack.com/p/from-working-paper-to-witness-stand) counts 58 AI papers — just under 10% of 599 — at the 2026 NBER Summer Institute. Different meeting, different definition, much smaller programme: treat the gap from 6.5% as directional, not like-for-like. The story has five parts:
+The economist Jacob Viner is often credited with the observation that “economics is what economists do.” In light of this perspective, examining the discipline today requires looking directly at its current frontier. What emerging themes are driving contemporary economic research?
+
+At the [2027 AEA/ASSA Annual Meeting](https://econwip.eu/conferences/aea/2027/), which opens in Washington on 2 January, **147 of 2,263 papers** are about artificial intelligence. In 2023 there were 9. We read nine years of American Economic Association meeting programmes, 20,741 papers, to see what happened. The story has five parts:
 
 1. **AI is surging**; research on algorithms and robots is not.
 2. **Sessions devoted to AI**, which take off in 2025, account for about half of the rise.
@@ -26,7 +28,7 @@ At the [2027 AEA/ASSA Annual Meeting](https://econwip.eu/conferences/aea/2027/),
 
 AI went from 0.4% of papers (9) in 2023 to 6.5% (147) in 2027. The two neighbouring topics stayed at around 1% of the programme or less, so this is not old robot research under a new name.
 
-Where do we draw the line?
+Where do we draw the line between a paper about AI, and a paper about close but different topics such as algorithmic systems or automation and robots? 
 
 **AI:** the paper studies artificial intelligence or machine learning as an economic phenomenon.
 
@@ -43,9 +45,9 @@ Where do we draw the line?
 - *Robots and Labor Market Adjustments* (2020), [Wolfgang Dauth](https://econwip.eu/author/wolfgang-dauth/), [Sebastian Findeisen](https://econwip.eu/author/sebastian-findeisen/), [Jens Suedekum](https://econwip.eu/author/jens-suedekum/) and co-authors ([Institut für Arbeitsmarkt und Berufsforschung](https://econwip.eu/institution/institut-fur-arbeitsmarkt-und-berufsforschung/), [University of Würzburg](https://econwip.eu/institution/university-of-wurzburg/), [University of Mannheim](https://econwip.eu/institution/university-of-mannheim/), [Heinrich Heine University Düsseldorf](https://econwip.eu/institution/heinrich-heine-university-dusseldorf/)): industrial robots left total German employment unchanged, shifting jobs from manufacturing to services.
 - *Minimum Wages and Rise of the Robots* (2027), [Erik Brynjolfsson](https://econwip.eu/author/erik-brynjolfsson/), [J. Frank Li](https://econwip.eu/author/j-frank-li/), [Javier Miranda](https://econwip.eu/author/javier-miranda/) and co-authors ([Stanford University](https://econwip.eu/institution/stanford-university/), [University of British Columbia](https://econwip.eu/institution/university-of-british-columbia/), [Friedrich-Schiller University](https://econwip.eu/institution/friedrich-schiller-university/)): how minimum wages affect firms' adoption of automation.
 
-## 2. AI sessions take off in 2025
+## 2. Dedicated sessions on AI take off in 2025
 
-**About half of the rise comes through sessions devoted to AI.** Of the 138 additional AI papers between 2023 and 2027, 74 are in the growth of sessions that are at least half on AI. The other half is spread across sessions on other subjects.
+**About half of the rise comes through sessions entirely devoted to AI.** Of the 138 additional AI papers between 2023 and 2027, 74 are in the growth of sessions that are at least half on AI. The other half is spread across sessions on other subjects.
 
 A session is where a topic gets its own audience. We count two kinds: sessions where **every** paper is about AI, and sessions where **at least half** are.
 
@@ -65,9 +67,7 @@ A session is where a topic gets its own audience. We count two kinds: sessions w
 
 *"At least half" includes the all-AI sessions.*
 
-Because total programme size barely moves — 466 to 490 sessions a year — AI's rise is close to zero-sum at the session level: slots for AI-heavy sessions come from somewhere. A word-count analysis of AEA and AFA session names and paper titles by [Joshua Rauh and Aaron Gelberg](https://libertylensecon.substack.com/p/a-word-count-analysis-of-aea-and) (Liberty Lens, January 2025) saw the turn early: in 2025 "AI" entered the top 50 title words for the first time (29th), while "race/racial" (8th in 2024) and "disparity" (25th) dropped out of the top 50 and "inequality" fell from 15th to 24th. Word ranks are not paper counts, and a falling rank does not prove AI displaced those topics — but with a fixed programme, something has to give.
-
-Nor can a programme share alone separate supply from selection. It reflects what authors submit and session organisers propose, filtered by what the programme accepts, within those fixed slots. A surge in submissions and a friendlier reception look the same in these counts; what we can show is what reached the programme, not which margin moved.
+Because total programme size barely moves, 466 to 490 sessions a year, AI's rise is close to zero-sum at the session level: slots for AI-heavy sessions come from somewhere. A word-count analysis of AEA and AFA session names and paper titles by [Joshua Rauh and Aaron Gelberg](https://libertylensecon.substack.com/p/a-word-count-analysis-of-aea-and) (Liberty Lens, January 2025) saw the turn early: in 2025 "AI" entered the top 50 title words for the first time (29th), while "race/racial" (8th in 2024) and "disparity" (25th) dropped out of the top 50 and "inequality" fell from 15th to 24th. Word ranks are not paper counts, and a falling rank does not prove AI displaced those topics, but with a fixed programme, something has to give. Nor can a programme share alone separate supply from selection. It reflects what authors submit and session organisers propose, filtered by what the programme accepts, within those fixed slots. A surge in submissions and a friendlier reception look the same in these counts; what we can show is what reached the programme, not which margin moved.
 
 **Before 2025 there was not a single session entirely about AI.** In 2027 there are 15.
 
@@ -96,9 +96,9 @@ All 15 all-AI sessions of 2027:
 - *Research on AI in Economic Education*
 - *Using AI in Undergraduate Economics Classrooms*
 
-The work titles lean towards reassurance ("augmenting, not eliminating") or distribution ("barriers", "inequality") more than towards mass job loss. The [2027 programme](https://econwip.eu/conferences/aea/2027/) has times and rooms.
+The work titles lean towards reassurance ("augmenting, not eliminating") or distribution ("barriers", "inequality") more than towards mass job loss. You can review the full list of AI sessions on the ASSA meeting [2027 programme](https://econwip.eu/conferences/aea/2027/).
 
-What is inside such a session? Two papers from *Human-AI Interaction: Theory and Evidence*:
+What is inside such a session? Here are two papers in the session *Human-AI Interaction: Theory and Evidence* for example:
 
 - *The Limits of AI Trading* (2027), [Winston Dou](https://econwip.eu/author/winston-dou/), [Itay Goldstein](https://econwip.eu/author/itay-goldstein/), [Zigang Li](https://econwip.eu/author/zigang-li/) and co-authors ([National Bureau of Economic Research](https://econwip.eu/institution/national-bureau-of-economic-research/), [University of Pennsylvania](https://econwip.eu/institution/university-of-pennsylvania/), [University of Toronto](https://econwip.eu/institution/university-of-toronto/)): on trading with AI.
 - *The Household Impact of Generative AI: Evidence from Internet Browsing Behavior* (2027), [Michael Blank](https://econwip.eu/author/michael-blank/), [Gregor Schubert](https://econwip.eu/author/gregor-schubert/), [Miao Ben Zhang](https://econwip.eu/author/miao-ben-zhang/) ([Stanford University](https://econwip.eu/institution/stanford-university/), [University of California, Los Angeles](https://econwip.eu/institution/university-of-california-los-angeles/), [University of Southern California](https://econwip.eu/institution/university-of-southern-california/)): on how households use generative AI, from browsing data.
@@ -112,13 +112,11 @@ What is inside such a session? Two papers from *Human-AI Interaction: Theory and
 | AI as a topic (same series as Section 1) | 0.3% | 0.4% | 3.8% | **6.5%** |
 | AI as a tool | 1.9% | 2.4% | 4.4% | 4.1% |
 
-*2026 is included because it is the last year before the two lines cross.*
-
 Tool use has roughly doubled its share since 2019. The topic has multiplied by more than twenty and moved ahead in 2027. We only see methods that authors mention in their title or abstract, so tool use is probably undercounted. Each paper is counted once.
 
-Our 4.1% is a narrow margin: AI mentioned as a method in the title or abstract, not AI used behind the scenes for coding or drafting. Two recent studies put numbers around it, on different margins. [Scott Wallsten](https://techpolicyinstitute.org/publications/artificial-intelligence/is-ai-replacing-human-research-assistants-evidence-from-nber-working-papers/) (Technology Policy Institute, November 2026) had language models read the acknowledgements and disclosures of all 11,718 NBER working papers from 2018 to October 2026: statements of AI use in the cover block reach about 5% of papers in 2026 — about one in twenty — while the share thanking a human research assistant fell from 40% before ChatGPT to 37% after (2–2.5 points against 2018–19 alone; 3–5 points for authors who appear in both periods). In the full texts he could read, most disclosed use is a model applied to data, not an assistant doing research tasks, and outside NBER's methods series the fall in assistant credits is not concentrated where AI use is disclosed. [Maryam Feyzollahi and Nima Rafizadeh](https://doi.org/10.1016/j.econlet.2025.112265) (*Economics Letters*, 2025) measure a third margin — writing style in 25 top economics journals, 2001–2024 — and estimate a 4.76-point rise in LLM-characteristic language in 2023–24, more than doubling from 2.85 points in 2023 to 6.67 in 2024. Explicit method mentions (ours), disclosed use (Wallsten), and linguistic footprint (theirs) are three different windows on the same shift in how research is produced; none counts everyone who used AI in private.
+Our 4.1% is a narrow margin: AI mentioned as a method in the title or abstract, not AI used behind the scenes for coding or drafting. Two recent studies put numbers around it, on different margins. [Scott Wallsten](https://techpolicyinstitute.org/publications/artificial-intelligence/is-ai-replacing-human-research-assistants-evidence-from-nber-working-papers/) (Technology Policy Institute, November 2026) had language models read the acknowledgements and disclosures of all 11,718 NBER working papers from 2018 to October 2026: statements of AI use in the cover block reach about 5% of papers in 2026, about one in twenty, while the share thanking a human research assistant fell from 40% before ChatGPT to 37% after (2–2.5 points against 2018–19 alone; 3–5 points for authors who appear in both periods). In the full texts he could read, most disclosed use is a model applied to data, not an assistant doing research tasks, and outside NBER's methods series the fall in assistant credits is not concentrated where AI use is disclosed. [Maryam Feyzollahi and Nima Rafizadeh](https://doi.org/10.1016/j.econlet.2025.112265) (*Economics Letters*, 2025) measure a third margin, writing style in 25 top economics journals, 2001–2024, and estimate a 4.76-point rise in LLM-characteristic language in 2023–24, more than doubling from 2.85 points in 2023 to 6.67 in 2024. Explicit method mentions (ours), disclosed use (Wallsten), and linguistic footprint (theirs) are three different windows on the same shift in how research is produced; none counts everyone who used AI in private.
 
-Why does tool use look slower on a conference programme than in everyday professional chatter? Part of the answer may be where each conversation lives. [Luka Šikić](https://www.lukasikic.info/ai/), mapping 661 AI-and-economics resources across papers, tools, guides, podcasts and courses, finds formal papers carrying the substantive debate (growth, labour, welfare) while practical know-how — coding, peer review — sits in guides and tools that papers rarely link to: in the small set of in-collection links he could observe, only 5% of papers' links reach a guide. His one-sentence summary of the split: "Intelligence became cheap and trust did not, so the new scarce factor is verified judgment." A conference programme, like a journal, sees the first register far better than the second. Fittingly, his collection finds papers studying mainly OpenAI/ChatGPT while guides lean to Anthropic/Claude; our own classification pipeline (below) also ran on Claude.
+Why does tool use look slower on a conference programme than in everyday professional chatter? Part of the answer may be where each conversation lives. [Luka Šikić](https://www.lukasikic.info/ai/), mapping 661 AI-and-economics resources across papers, tools, guides, podcasts and courses, finds formal papers carrying the substantive debate (growth, labour, welfare) while practical know-how, coding, peer review, sits in guides and tools that papers rarely link to: in the small set of in-collection links he could observe, only 5% of papers' links reach a guide. His one-sentence summary of the split: "Intelligence became cheap and trust did not, so the new scarce factor is verified judgment." A conference programme, like a journal, sees the first register far better than the second. 
 
 **AI as a topic:** the question is about AI.
 
@@ -195,7 +193,7 @@ The surprise is at the top of the intensity ranking. **More than one in three** 
 
 ### What is asked
 
-A JEL code says which field a paper belongs to, not what it asks. So we read all 348 AI papers and sorted them by question.
+A JEL code says which field a paper belongs to, not what it asks or the type of results found. So we read all 348 AI papers and classified what is the topic linked to AI impact?
 
 | Question | 2019–2023 | 2025 | 2027 |
 |---|---:|---:|---:|
@@ -211,15 +209,13 @@ A JEL code says which field a paper belongs to, not what it asks. So we read all
 | Competition, pricing and market design | 12 | 4 | 4 |
 | **All AI papers** | **52** | **44** | **147** |
 
-*Columns show 2019–2023 pooled, 2025 and 2027. The 2024 and 2026 meetings are omitted here for width; the nine-year totals quoted below include them.*
-
-The agenda has been reshuffled. In 2019–2023, three questions shared the agenda: jobs, algorithmic bias and governance, and pricing and collusion, with [Emilio Calvano](https://econwip.eu/author/emilio-calvano/) and co-authors on the last. By 2027, competition and pricing is down to 4 papers, while finance has gone from 3 to 25 and two questions that barely existed, teaching and data centres, account for 22.
+The agenda has been reshuffled. In 2019–2023, three questions shared the agenda: jobs, algorithmic bias and governance, and pricing and collusion. By 2027, competition and pricing is down to 4 papers, while finance has gone from 3 to 25 and two questions that barely existed, teaching and data centres, account for 22.
 
 Does this just repeat the JEL codes? Partly. In 2027, 36 of the 43 jobs papers are coded in labor, 13 of the 15 teaching papers in general economics, and 20 of the 25 finance papers in finance. But questions about law and governance, human decisions or data centres are scattered across fields, so no single JEL page would show them.
 
 ### What is found
 
-We also asked how each abstract frames AI's effects: positive, negative, or Neutral/Other (effects going both ways, or conceptual, descriptive or not yet reported). Positive and negative are labels for the headline effect on the group studied — a benefit, or a cost such as lower nearby house prices — not judgements about aggregate welfare. Abstracts tend to lead with a paper's sharpest partial-equilibrium result, not its total welfare sign, so read these verdicts as framing, not as a welfare ranking.
+We also asked how each abstract frames AI's effects by asking a AI decision model to classify the tone of the abstracts: positive, negative, or neutral/other (effects going both ways, or conceptual, descriptive or not yet reported). Positive and negative are labels for the headline effect on the group studied, a benefit/positive impact of AI, or a cost/negative impact of AI such as lower nearby house prices, not judgements about aggregate welfare. Abstracts tend to lead with a paper's sharpest partial-equilibrium result, not its total welfare sign, so read these verdicts as framing, not as a welfare ranking.
 
 ![What is asked and what is found](charts/5_questions_verdicts.png)
 
@@ -238,7 +234,7 @@ There is a slight tilt towards caution in 2027, but no clear swing in mood over 
 **Positive:** the main result is a benefit.
 
 - *AI and Productivity: The Role of Innovation* (2027), [Viral Acharya](https://econwip.eu/author/viral-acharya/), [Xuehua Shao](https://econwip.eu/author/xuehua-shao/), [Zhaoxia Xu](https://econwip.eu/author/zhaoxia-xu/) ([New York University](https://econwip.eu/institution/new-york-university/), [UNSW Sydney](https://econwip.eu/institution/unsw-sydney/)): adopting firms gain in productivity through innovation.
-- *Do Information-Processing Frictions Drive the Local Bias?* (2027), [Hao Song](https://econwip.eu/author/hao-song/), [Filippos Papakonstantinou](https://econwip.eu/author/filippos-papakonstantinou/), [Angie Andrikogiannopoulou](https://econwip.eu/author/angie-andrikogiannopoulou/) ([King's College London](https://econwip.eu/institution/king-s-college-london/)): generative AI helps fund managers analyse distant firms.
+- *Do Information-Processing Frictions Drive the Local Bias?* (2027), [Hao Song](https://econwip.eu/author/hao-song/), [Filippos Papakonstantinou](https://econwip.eu/author/filippos-papakonstantinou/), [Angie Andrikogiannopoulou](https://econwip.eu/author/angie-andrikogiannopoulou/) ([King's College London](https://econwip.eu/institution/king-s-college-london/)): generative AI helps fund managers analyse distant firms, reducing the local bias.
 
 **Neutral/Other:** effects go both ways, or there is no result yet.
 
@@ -305,8 +301,8 @@ The leaders are familiar, but the field is wide open. Even Stanford's 17 papers 
 ## What to take from this
 
 - **For researchers:** AI is no longer a niche. A labor paper on AI now competes with dozens of others, while several large fields, macro among them, have barely started.
-- **For job-market candidates and organizers:** 22 dedicated sessions is a lot of demand for discussants who know this literature.
-- **For everyone:** conference programmes are an early reading of a long pipeline — working paper, replication, graduate syllabus, standard practice, "generally accepted," then policy or courtroom doctrine. [Phil Leslie](https://thejudgmentbottleneck.substack.com/p/from-working-paper-to-witness-stand) dates the modern event study to Fama, Fisher, Jensen and Roll (1969) and its arrival as courtroom doctrine to *Basic v. Levinson* (1988) — nearly two decades. Surging on a programme is joining the pipeline, not reaching the end of it.
+- **For job-market candidates and organizers:** 22 dedicated sessions is a lot of demand for experts who know the topic.
+- **For everyone:** Research is presented at conferences years before it is published—and often even before a working paper is released. That makes conference programmes an early signal of where academic research is headed. They sit at the start of a long pipeline: working paper, replication, graduate syllabus, standard practice, "generally accepted," and finally policy or courtroom doctrine. [Phil Leslie](https://thejudgmentbottleneck.substack.com/p/from-working-paper-to-witness-stand) dates the modern event study to Fama, Fisher, Jensen and Roll (1969), yet it did not become courtroom doctrine until *Basic v. Levinson* (1988)—nearly two decades later. 
 
 ## How we counted
 
@@ -314,9 +310,9 @@ The leaders are familiar, but the field is wide open. Even Stanford's 17 papers 
 - **AI papers:** a keyword search of titles and abstracts (AI, machine learning, large language models, generative AI, automation and related terms) produced candidates. Each was then classified by an AI assistant (Claude) from its title, session and an abstract excerpt, as studying AI, using it as a tool, automation only, or unrelated. General digital transformation does not count.
 - **Checks:** 200 randomly chosen papers outside the candidates showed no missed AI-topic paper. A sample that size cannot rule out a miss rate of up to about 1.5%, and the classifications have not been independently double-coded. That check speaks to missed papers outside the keyword candidates; it does not validate the labels assigned to candidates, or the question and verdict judgements below.
 - **Question and verdict:** assigned by the same AI assistant, one question and one verdict per paper, from the title and an abstract excerpt (usually its opening and closing lines). They are judgements, not measurements, and were not double-coded. By the standard set out in [Ludwig, Mullainathan and Rambachan](https://www.nber.org/papers/w33344) (*Annual Review of Economics*, 2026; NBER WP 33344), LLM-coded measures used for downstream analysis should be paired with a small human-coded validation sample, so that classification error can be estimated and corrected; without one, the size and pattern of the error cannot be assessed. We do not have such a sample for the question and verdict labels (or the JEL codes below), so read those splits as careful readings of abstract excerpts, not error-corrected estimates.
-- **Central banks:** all conferences in econwip.eu, 2019 to 2027; papers with identical titles counted once. Coverage differs by year, with far more conferences in 2026.
-- **JEL codes:** one per paper, taken from the AEA programme where it gives one and otherwise assigned by a model. Most are model-assigned (114 of the 147 AI papers in 2027), so read field counts as approximate.
-- **Institutions:** affiliations are matched automatically to institution records. A few papers appear on two programmes and are counted each time.
+- **Central banks:** all conferences in econwip.eu, 2019 to 2027; Coverage differs by year, with far more conferences in 2026.
+- **JEL codes:** one per paper, taken from the AEA programme where it gives one and otherwise assigned by a AI decision model. Most are model-assigned (114 of the 147 AI papers in 2027).
+- **Institutions:** affiliations are matched with fuzzy matching and AI with the Research Organisation Registry (ROR.org). 
 
 ## Explore it yourself
 
