@@ -69,7 +69,7 @@ A session is where a topic gets its own audience. We count two kinds: sessions w
 
 Because total programme size barely moves, 466 to 490 sessions a year, AI's rise is close to zero-sum at the session level: slots for AI-heavy sessions come from somewhere. A word-count analysis of AEA and AFA session names and paper titles by [Joshua Rauh and Aaron Gelberg](https://libertylensecon.substack.com/p/a-word-count-analysis-of-aea-and) (Liberty Lens, January 2025) saw the turn early: in 2025 "AI" entered the top 50 title words for the first time (29th), while "race/racial" (8th in 2024) and "disparity" (25th) dropped out of the top 50 and "inequality" fell from 15th to 24th. Word ranks are not paper counts, and a falling rank does not prove AI displaced those topics, but with a fixed programme, something has to give. Nor can a programme share alone separate supply from selection. It reflects what authors submit and session organisers propose, filtered by what the programme accepts, within those fixed slots. A surge in submissions and a friendlier reception look the same in these counts; what we can show is what reached the programme, not which margin moved.
 
-**Before 2025 there was not a single session entirely about AI.** In 2027 there are 15.
+**Before 2025 there was not a single session entirely about AI.** In 2027 there are 15 sessions with only AI papers based on the title and abstract of the papers (30 sessions dedicated to AI if we count the number of sessions with "AI" or "Artificial Intelligence" in the title of the session).
 
 The titles tell the story:
 
